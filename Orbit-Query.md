@@ -1,4 +1,4 @@
-# Parameters of orbit_query shortcode
+## Parameters of orbit_query shortcode
 1. cache: By default the value is 0. Expects value in **ms** for which the query will be cached in the transient cache.
 2. tax_query: Show posts associated with certain taxonomy and terms.
 Display posts that have one taxonomy ```[orbit_query tax_query="video-category:reels"]```
