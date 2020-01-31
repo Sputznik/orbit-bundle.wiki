@@ -1,4 +1,3 @@
-Welcome to the orbit-bundle wiki!
 
 Use this plugin to: 
 1. Create wordpress custom post types and custom taxonomies. 
