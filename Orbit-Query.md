@@ -3,7 +3,7 @@
 2. tax_query: Show posts associated with certain taxonomy and terms.
 Display posts that have one taxonomy ```[orbit_query tax_query="video-category:reels"]```
 or multiple terms of the same taxonomy ```[orbit_query tax_query="video-category:reels,brands"]```
-or multiple terms of different taxonomies ```[orbit_query tax_query="video-category:reels,brands#regions:asia,africa"]```
+or multiple terms of different taxonomies ```[orbit_query tax_query="video-category:reels,brandsANDregions:asia,africa"]```
 3. date_query: Show posts associated with a certain time and date period.
 Display posts that were published after 1st January 2019: ```[orbit_query date_query="after:2019/01/01"]```
 Display posts that were published before 1st January 2019: ```[orbit_query date_query="after:2019/01/01"]```
