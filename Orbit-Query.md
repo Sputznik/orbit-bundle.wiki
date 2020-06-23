@@ -7,7 +7,7 @@ or multiple terms of different taxonomies ```[orbit_query tax_query="video-categ
 3. date_query: Show posts associated with a certain time and date period.
 Display posts that were published after 1st January 2019: ```[orbit_query date_query="after:2019/01/01"]```
 Display posts that were published before 1st January 2019: ```[orbit_query date_query="after:2019/01/01"]```
-Display posts that were published between 1st January 2019 and 31st December 2019: ```[orbit_query date_query="after:2019/01/01#before:2019/31/12"]```
+Display posts that were published between 1st January 2019 and 31st December 2019: ```[orbit_query date_query="after:2019/01/01ANDbefore:2019/31/12"]```
 4. sticky_posts: By default the value is 0. If set to 1, it will keep the sticky posts on the top.
 5. exclude_sticky_posts: By default the value is 0. If set to 1, it will remove all the sticky posts from the query.
 6. post_type: Show posts associated with certain post status. By default the value is post.
